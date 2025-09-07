@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Generator</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-image: linear-gradient(to right top, #051937, #004d7a, #008793, #00bf72, #a8eb12);
+            width: 100%;
+        }
+
+        h1 {
+            font-size: 30px;
+            color: #fff;
+            text-shadow: 2px 3px 0px #898999;
+        }
+
+        .colorContainer {
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: #fff;
+        }
+
+        .colors {
+            margin: 20px auto;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .colors button {
+            margin: auto 20px;
+        }
+
+        .colbtn {
+            padding: 15px 40px;
+            font-size: 20px;
+            font-weight: 500;
+            color: #fff;
+            border-radius: 25px;
+            border: none;
+            cursor: pointer;
+            box-shadow: 9px 10px 7px rgba(0, 0, 0, 0.2)
+        }
+
+        #col2 {
+            background: #A8EB12;
+        }
+
+        #col1 {
+            background: #051937;
+        }
+
+        .colCode {
+            width: 40%;
+            margin: 10px auto;
+            display: block;
+            line-height: 1.4;
+            letter-spacing: 0.2px;
+            border-left: 3px solid #fff;
+            background-color: rgba(189, 189, 189, 0.1);
+            padding: 15px 8px 15px 17px;
+            border-radius: 5px;
+            color: #fff;
+            cursor: pointer;
+            position: relative;
+        }
+
+        .toast {
+            position: absolute;
+            bottom: 20%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: #000;
+        }
+
+        #direction {
+            margin: 20px auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            cursor: pointer;
+        }
+
+        #grad {
+            padding: 10px 20px;
+            border-radius: 10px;
+            -webkit-appearance: none;
+            appearance: none;
+            background-color: rgba(255, 255, 255, 0.2);
+            color: grey;
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="colorContainer">
+        <h1>Generate a Css Color Gradient</h1>
+        <div class="colors">
+            <div id="direction" class="directions">
+                <span data-value="to right">→ Right &nbsp|</span>
+                <span data-value="to left">← Left &nbsp|</span>
+                <span data-value="to bottom">↓ Bottom &nbsp|</span>
+                <span data-value="to top">↑ Top &nbsp|</span>
+                <span data-value="to bottom right">↘ Diagonal &nbsp|</span>
+                <span data-value="to bottom left">↙ Diagonal &nbsp|</span>
+                <select id="grad">
+                    <option>linear</option>
+                    <option>radial</option>
+                </select>
+            </div>
+            <div id="colBtn">
+                <button id="col1" class="colbtn">#051937</button>
+                <button id="col2" class="colbtn">#A8EB12</button>
+            </div>
+        </div>
+        copy code here!
+        <div class="colCode">
+            background-image: linear-gradient(to right top, #051937, #004d7a, #008793, #00bf72, #a8eb12);
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
