@@ -16,17 +16,25 @@
         body {
             background-image: linear-gradient(to right top, #051937, #004d7a, #008793, #00bf72, #a8eb12);
             width: 100%;
+            min-height: 100vh;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 10px;
+            /* overflow: hidden; */
         }
 
         h1 {
-            font-size: 30px;
+            font-size: clamp(1.5rem, 4vw, 2.5rem);
             color: #fff;
             text-shadow: 2px 3px 0px #898999;
+            text-align: center;
         }
 
         .colorContainer {
             width: 100vw;
-            height: 100vh;
+            max-width: 800px;
             display: flex;
             flex-direction: column;
             justify-content: center;
@@ -46,6 +54,12 @@
             margin: auto 20px;
         }
 
+        #colBtn {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
         .colbtn {
             padding: 15px 40px;
             font-size: 20px;
@@ -59,14 +73,16 @@
 
         #col2 {
             background: #A8EB12;
+            margin-bottom: 10px;
         }
 
         #col1 {
             background: #051937;
+            margin-bottom: 10px;
         }
 
         .colCode {
-            width: 40%;
+            width: 70%;
             margin: 10px auto;
             display: block;
             line-height: 1.4;
@@ -78,11 +94,12 @@
             color: #fff;
             cursor: pointer;
             position: relative;
+            overflow-wrap: break-word;
         }
 
         .toast {
             position: absolute;
-            bottom: 20%;
+            bottom: 5%;
             left: 50%;
             transform: translate(-50%, -50%);
             color: #000;
@@ -93,6 +110,7 @@
             display: flex;
             justify-content: center;
             align-items: center;
+            flex-wrap: wrap;
             gap: 20px;
             cursor: pointer;
         }
@@ -105,6 +123,31 @@
             background-color: rgba(255, 255, 255, 0.2);
             color: grey;
             border: none;
+        }
+
+        @media (max-width: 600px) {
+            .colbtn {
+                padding: 10px 20px;
+                font-size: 1rem;
+            }
+
+            #colBtn {
+                flex-direction: column;
+            }
+
+            .colCode {
+                font-size: 0.9rem;
+                padding: 12px 10px;
+            }
+
+            #direction span {
+                font-size: 0.9rem;
+            }
+
+            #grad {
+                font-size: 0.9rem;
+                padding: 6px 10px;
+            }
         }
     </style>
 </head>
